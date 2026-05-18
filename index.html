@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RailWay Premium</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🚄 RailWay Premium</div>
+
+  <nav class="nav">
+    <a href="#home" data-i18n="home">Главная</a>
+    <a href="#schedule" data-i18n="schedule">Расписание</a>
+    <a href="#payment" data-i18n="payment">Оплата</a>
+    <a href="#contacts" data-i18n="contacts">Контакты</a>
+  </nav>
+
+  <div class="controls">
+
+    <div class="language-dropdown">
+      <button class="dropdown-btn">🌍 Language</button>
+
+      <div class="dropdown-menu">
+        <button class="lang-btn" data-lang="ru">🇷🇺 Русский</button>
+        <button class="lang-btn" data-lang="en">🇬🇧 English</button>
+        <button class="lang-btn" data-lang="az">🇦🇿 Azərbaycan</button>
+      </div>
+    </div>
+
+    <button id="themeToggle">🌙</button>
+
+  </div>
+</header>
+
+<aside class="cart-sidebar">
+
+<h2 data-i18n="cart">Корзина</h2>
+
+<div id="cartItems"></div>
+
+<div class="cart-total">
+<span data-i18n="total">Итого</span>:
+<strong id="total">0 AZN</strong>
+</div>
+
+<button class="checkout-btn" data-i18n="checkout">Перейти к оплате</button>
+
+</aside>
+
+<section class="hero" id="home">
+
+<div class="slider">
+<img class="slide active" src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=1600&auto=format&fit=crop">
+<img class="slide" src="https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=1600&auto=format&fit=crop">
+<img class="slide" src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?q=80&w=1600&auto=format&fit=crop">
+</div>
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+<span class="badge">SMART STATION SYSTEM</span>
+
+<h1 data-i18n="heroTitle">Современная система вокзалов</h1>
+
+<p data-i18n="heroText">
+Онлайн покупка билетов, расписание поездов,
+корзина, оплата картой и управление поездками.
+</p>
+
+<div class="hero-buttons">
+<button class="primary-btn" data-i18n="buyNow">Купить билет</button>
+<button class="secondary-btn" data-i18n="watchSchedule">Посмотреть расписание</button>
+</div>
+</div>
+
+</section>
+
+<section class="section" id="schedule">
+
+<div class="section-title">
+<h2 data-i18n="scheduleTitle">Расписание поездов</h2>
+<p data-i18n="scheduleDesc">Популярные направления</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=1200&auto=format&fit=crop">
+<h3>Express 01</h3>
+<p>Баку → Гянджа</p>
+<div class="price">18 AZN</div>
+<button class="primary-btn add-cart" data-name="Express 01" data-price="18" data-i18n="buyNow">Купить билет</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=1200&auto=format&fit=crop">
+<h3>Night Rail</h3>
+<p>Баку → Шеки</p>
+<div class="price">25 AZN</div>
+<button class="primary-btn add-cart" data-name="Night Rail" data-price="25" data-i18n="buyNow">Купить билет</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?q=80&w=1200&auto=format&fit=crop">
+<h3>Luxury Rail</h3>
+<p>Баку → Нахчыван</p>
+<div class="price">40 AZN</div>
+<button class="primary-btn add-cart" data-name="Luxury Rail" data-price="40" data-i18n="buyNow">Купить билет</button>
+</div>
+
+</div>
+</section>
+
+<section class="section payment-section" id="payment">
+
+<div class="section-title">
+<h2 data-i18n="paymentTitle">Оплата картой</h2>
+<p data-i18n="paymentDesc">Безопасная онлайн оплата билетов</p>
+</div>
+
+<div class="payment-layout">
+
+<div class="payment-form">
+<input type="text" placeholder="Имя владельца карты">
+<input type="text" placeholder="Номер карты">
+
+<div class="row">
+<input type="text" placeholder="MM/YY">
+<input type="text" placeholder="CVV">
+</div>
+
+<button class="pay-btn" id="payBtn" data-i18n="payNow">Оплатить</button>
+</div>
+
+<div class="card-preview">
+<div class="chip"></div>
+
+<h2>**** **** **** 2026</h2>
+
+<div class="card-bottom">
+<span>RAILWAY USER</span>
+<span>12/29</span>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer id="contacts">
+
+<div class="footer-grid">
+
+<div>
+<h3>RailWay Premium</h3>
+<p data-i18n="footerText">Современная система вокзалов нового поколения.</p>
+</div>
+
+<div>
+<h4 data-i18n="contacts">Контакты</h4>
+<p>📞 +994 50 123 45 67</p>
+<p>📞 +994 55 987 65 43</p>
+<p>✉ support@railway.az</p>
+</div>
+
+<div>
+<h4 data-i18n="socials">Соцсети</h4>
+<p>Instagram: @railway</p>
+<p>Telegram: @railway_support</p>
+<p>Facebook: Railway Premium</p>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
